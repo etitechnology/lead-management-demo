@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sign In | Rivera Construction</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']},colors:{brand:{blue:'#1e3a5f',navy:'#0f2440',orange:'#e8722a','orange-dark':'#d4611f','orange-light':'#f5a623'}}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-white text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-brand-navy text-white shadow-lg fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <a href="./" class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-lg tracking-tight">Rivera Construction</span></a>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Book Consultation</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Check Status</a>
+      <a href="portal-dashboard" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Client Portal</a>
+      <a href="admin-home" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Admin Panel</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium bg-white/15">Sign In</a>
+    </div>
+    <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden p-2"><span class="material-symbols-outlined">menu</span></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2">
+    <a href="./" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Book Consultation</a>
+    <a href="login" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Check Status</a>
+    <a href="portal-dashboard" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Client Portal</a>
+    <a href="admin-home" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Admin Panel</a>
+    <a href="login" class="block px-3 py-2 rounded-lg text-sm font-medium bg-white/15">Sign In</a>
+  </div>
+</nav>
+
+<!-- Login Section -->
+<section class="pt-16 min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center">
+  <div class="max-w-md mx-auto px-4 sm:px-6 w-full py-16">
+    <!-- Customer Login -->
+    <div id="customer-login">
+      <div class="text-center mb-8">
+        <div class="w-16 h-16 bg-brand-navy rounded-2xl flex items-center justify-center mx-auto mb-4"><span class="material-symbols-outlined text-brand-orange text-3xl" style="font-variation-settings:'FILL' 1;">construction</span></div>
+        <h1 class="text-2xl font-extrabold mb-2">Check Your Inquiry Status</h1>
+        <p class="text-slate-500 text-sm">Enter your email and confirmation code to view your project status</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+        <div class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Email Address</label>
+            <div class="relative">
+              <span class="material-symbols-outlined text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 text-lg">mail</span>
+              <input type="email" class="w-full border border-slate-300 rounded-lg pl-10 pr-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="jennifer.walsh@email.com" value="jennifer.walsh@email.com"/>
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Confirmation Code</label>
+            <div class="relative">
+              <span class="material-symbols-outlined text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 text-lg">confirmation_number</span>
+              <input type="text" class="w-full border border-slate-300 rounded-lg pl-10 pr-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange uppercase tracking-widest" placeholder="RC-2026-XXXX" value="RC-2026-0847"/>
+            </div>
+          </div>
+          <a href="portal-dashboard" class="w-full bg-brand-orange hover:bg-brand-orange-dark text-white py-2.5 rounded-lg font-semibold text-sm flex items-center justify-center gap-2 transition cursor-pointer"><span class="material-symbols-outlined text-lg">login</span> View My Status</a>
+        </div>
+        <div class="mt-4 text-center">
+          <p class="text-xs text-slate-400">Your confirmation code was emailed when you submitted your inquiry</p>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="flex items-center gap-4 my-8">
+        <div class="flex-1 h-px bg-slate-200"></div>
+        <span class="text-xs text-slate-400 uppercase font-medium">or</span>
+        <div class="flex-1 h-px bg-slate-200"></div>
+      </div>
+
+      <!-- Admin Login -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+        <h2 class="font-bold text-lg mb-1">Staff Login</h2>
+        <p class="text-xs text-slate-500 mb-4">For Rivera Construction team members only</p>
+        <div class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+            <input type="email" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="carlos@riveraconstruction.com"/>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Password</label>
+            <input type="password" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;"/>
+          </div>
+          <div class="flex items-center justify-between">
+            <label class="flex items-center gap-2 text-sm text-slate-600"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/> Remember me</label>
+            <a href="#" class="text-xs text-brand-orange hover:underline">Forgot password?</a>
+          </div>
+          <a href="admin-home" class="w-full bg-brand-navy hover:bg-brand-blue text-white py-2.5 rounded-lg font-semibold text-sm flex items-center justify-center gap-2 transition cursor-pointer"><span class="material-symbols-outlined text-lg">admin_panel_settings</span> Sign In to Admin</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-400 py-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-white">Rivera Construction</span></div>
+      <div class="text-sm">Serving Orange County, CA &bull; (714) 555-1234 &bull; info@riveraconstruction.com</div>
+      <div class="text-xs">&copy; 2026 Rivera Construction. All rights reserved.</div>
+    </div>
+    <div class="text-center mt-6 pt-4 border-t border-slate-800"><div class="text-xs text-slate-500">Lead management system powered by <a href="https://etitechnology.com" class="text-brand-orange hover:underline">ETI Technology</a></div></div>
+  </div>
+</footer>
+</body></html>

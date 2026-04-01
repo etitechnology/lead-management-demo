@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings | Rivera Construction</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']},colors:{brand:{blue:'#1e3a5f',navy:'#0f2440',orange:'#e8722a','orange-dark':'#d4611f','orange-light':'#f5a623'}}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-brand-navy text-white shadow-lg fixed top-0 w-full z-50">
+  <div class="px-4 sm:px-6"><div class="flex justify-between items-center h-14">
+    <div class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-lg tracking-tight">Rivera Construction</span><span class="text-xs bg-brand-orange px-2 py-0.5 rounded-full ml-2 font-medium">ADMIN</span></div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Book Consultation</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Check Status</a>
+      <a href="portal-dashboard" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Client Portal</a>
+      <a href="admin-home" class="px-3 py-1.5 rounded-full text-sm font-medium bg-white/15">Admin Panel</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Sign In</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="relative p-2 text-slate-400 hover:text-white"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span></button>
+      <div class="flex items-center gap-2 ml-2 pl-3 border-l border-slate-600"><div class="w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div><span class="text-sm hidden sm:inline">Carlos Rivera</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="flex pt-14">
+  <!-- Sidebar -->
+  <aside class="w-56 bg-slate-800 text-slate-300 min-h-screen fixed left-0 top-14 overflow-y-auto pb-8">
+    <nav class="p-3 space-y-1 text-sm">
+      <a href="admin-home" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a>
+      <a href="admin-leads" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">view_kanban</span>Lead Board</a>
+      <a href="admin-lead-detail" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">person</span>Lead Detail</a>
+      <a href="admin-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">analytics</span>Analytics</a>
+      <a href="admin-settings" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-slate-700 text-white font-medium"><span class="material-symbols-outlined text-lg">settings</span>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-56 flex-1 p-6 min-h-screen">
+    <div class="mb-6">
+      <h1 class="text-2xl font-extrabold">Settings</h1>
+      <p class="text-slate-500 text-sm">Configure your lead management system</p>
+    </div>
+
+    <div class="space-y-6">
+      <!-- Inquiry Form Fields -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-1 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">dynamic_form</span> Inquiry Form Fields</h3>
+        <p class="text-sm text-slate-500 mb-4">Customize which fields appear on the public inquiry form</p>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead class="bg-slate-50 border-b border-slate-200">
+              <tr>
+                <th class="text-left px-4 py-2 font-semibold text-slate-600">Field Name</th>
+                <th class="text-center px-4 py-2 font-semibold text-slate-600">Enabled</th>
+                <th class="text-center px-4 py-2 font-semibold text-slate-600">Required</th>
+                <th class="text-center px-4 py-2 font-semibold text-slate-600">Order</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr><td class="px-4 py-2.5 font-medium">First Name</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked disabled class="rounded border-slate-300 text-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked disabled class="rounded border-slate-300 text-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">1</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Last Name</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked disabled class="rounded border-slate-300 text-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked disabled class="rounded border-slate-300 text-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">2</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Email Address</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked disabled class="rounded border-slate-300 text-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked disabled class="rounded border-slate-300 text-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">3</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Phone Number</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">4</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Property Address</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">5</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Service Type</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">6</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Estimated Budget</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">7</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Desired Timeline</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">8</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Project Description</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">9</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">Photo Upload</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">10</td></tr>
+              <tr><td class="px-4 py-2.5 font-medium">How Did You Hear About Us?</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center text-slate-400">11</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="flex justify-end mt-4"><button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-2 rounded-lg text-sm font-medium">Save Field Config</button></div>
+      </div>
+
+      <!-- Auto-Response Message -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-1 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">auto_awesome</span> Auto-Response Message</h3>
+        <p class="text-sm text-slate-500 mb-4">Sent immediately when a new inquiry is submitted. Use {{first_name}}, {{service}}, and {{confirmation_code}} as placeholders.</p>
+        <div class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Email Subject</label>
+            <input type="text" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" value="Thank you for contacting Rivera Construction!"/>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Email Body</label>
+            <textarea rows="6" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">Hi {{first_name}},
+
+Thank you for reaching out to Rivera Construction about your {{service}} project! We've received your inquiry and our team is reviewing the details.
+
+Your confirmation code is: {{confirmation_code}}
+You can use this code to check your inquiry status anytime at our website.
+
+A member of our team will be in touch within 24 hours to discuss your project. In the meantime, feel free to reply to this email with any additional questions or photos.
+
+Best regards,
+The Rivera Construction Team
+(714) 555-1234</textarea>
+          </div>
+          <div class="flex items-center gap-4">
+            <label class="flex items-center gap-2 text-sm"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/> Send auto-response email</label>
+            <label class="flex items-center gap-2 text-sm"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/> Send SMS confirmation</label>
+          </div>
+          <div class="flex justify-end"><button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-2 rounded-lg text-sm font-medium">Save Message</button></div>
+        </div>
+      </div>
+
+      <!-- Staff Accounts -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <div class="flex justify-between items-center mb-4">
+          <div>
+            <h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">group</span> Staff Accounts</h3>
+            <p class="text-sm text-slate-500">Manage team members and their roles</p>
+          </div>
+          <button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">person_add</span> Add Staff</button>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead class="bg-slate-50 border-b border-slate-200">
+              <tr>
+                <th class="text-left px-4 py-2 font-semibold text-slate-600">Name</th>
+                <th class="text-left px-4 py-2 font-semibold text-slate-600">Email</th>
+                <th class="text-left px-4 py-2 font-semibold text-slate-600">Role</th>
+                <th class="text-center px-4 py-2 font-semibold text-slate-600">Status</th>
+                <th class="text-center px-4 py-2 font-semibold text-slate-600">Active Leads</th>
+                <th class="text-left px-4 py-2 font-semibold text-slate-600"></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="hover:bg-slate-50">
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-7 h-7 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div><span class="font-medium">Carlos Rivera</span></div></td>
+                <td class="px-4 py-3 text-slate-500">carlos@riveraconstruction.com</td>
+                <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded text-xs font-medium">Admin / Owner</span></td>
+                <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Active</span></td>
+                <td class="px-4 py-3 text-center font-medium">38</td>
+                <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">edit</span></button></td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-7 h-7 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MS</div><span class="font-medium">Maria Santos</span></div></td>
+                <td class="px-4 py-3 text-slate-500">maria@riveraconstruction.com</td>
+                <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded text-xs font-medium">Sales Manager</span></td>
+                <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Active</span></td>
+                <td class="px-4 py-3 text-center font-medium">42</td>
+                <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">edit</span></button></td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-7 h-7 bg-green-600 rounded-full flex items-center justify-center text-white text-xs font-bold">DK</div><span class="font-medium">David Kim</span></div></td>
+                <td class="px-4 py-3 text-slate-500">david@riveraconstruction.com</td>
+                <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded text-xs font-medium">Estimator</span></td>
+                <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Active</span></td>
+                <td class="px-4 py-3 text-center font-medium">28</td>
+                <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">edit</span></button></td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-7 h-7 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">JO</div><span class="font-medium">Jennifer Ortiz</span></div></td>
+                <td class="px-4 py-3 text-slate-500">jennifer@riveraconstruction.com</td>
+                <td class="px-4 py-3"><span class="bg-orange-100 text-orange-700 px-2 py-0.5 rounded text-xs font-medium">Office Manager</span></td>
+                <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Active</span></td>
+                <td class="px-4 py-3 text-center font-medium">19</td>
+                <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">edit</span></button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Notification Preferences -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-1 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">notifications</span> Notification Preferences</h3>
+        <p class="text-sm text-slate-500 mb-4">Choose how your team gets notified about lead activity</p>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead class="bg-slate-50 border-b border-slate-200">
+              <tr>
+                <th class="text-left px-4 py-2 font-semibold text-slate-600">Event</th>
+                <th class="text-center px-4 py-2 font-semibold text-slate-600">Email</th>
+                <th class="text-center px-4 py-2 font-semibold text-slate-600">SMS</th>
+                <th class="text-center px-4 py-2 font-semibold text-slate-600">In-App</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr><td class="px-4 py-2.5">New inquiry submitted</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td></tr>
+              <tr><td class="px-4 py-2.5">Lead responds to message</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td></tr>
+              <tr><td class="px-4 py-2.5">Lead uploads photos</td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td></tr>
+              <tr><td class="px-4 py-2.5">Quote expiring soon (7 days)</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td></tr>
+              <tr><td class="px-4 py-2.5">No response after 48 hours</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td></tr>
+              <tr><td class="px-4 py-2.5">Deal won</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td></tr>
+              <tr><td class="px-4 py-2.5">Weekly performance report</td><td class="px-4 py-2.5 text-center"><input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td><td class="px-4 py-2.5 text-center"><input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="flex justify-end mt-4"><button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-2 rounded-lg text-sm font-medium">Save Notifications</button></div>
+      </div>
+
+      <!-- Business Hours -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-1 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">schedule</span> Business Hours</h3>
+        <p class="text-sm text-slate-500 mb-4">Set your operating hours for auto-response timing and response time tracking</p>
+        <div class="space-y-2 max-w-lg">
+          <div class="flex items-center gap-4">
+            <span class="w-24 text-sm font-medium">Monday</span>
+            <input type="time" value="07:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <span class="text-slate-400">to</span>
+            <input type="time" value="18:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="w-24 text-sm font-medium">Tuesday</span>
+            <input type="time" value="07:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <span class="text-slate-400">to</span>
+            <input type="time" value="18:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="w-24 text-sm font-medium">Wednesday</span>
+            <input type="time" value="07:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <span class="text-slate-400">to</span>
+            <input type="time" value="18:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="w-24 text-sm font-medium">Thursday</span>
+            <input type="time" value="07:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <span class="text-slate-400">to</span>
+            <input type="time" value="18:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="w-24 text-sm font-medium">Friday</span>
+            <input type="time" value="07:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <span class="text-slate-400">to</span>
+            <input type="time" value="17:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="w-24 text-sm font-medium">Saturday</span>
+            <input type="time" value="08:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <span class="text-slate-400">to</span>
+            <input type="time" value="14:00" class="border border-slate-300 rounded-lg px-2 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange"/>
+            <input type="checkbox" checked class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="w-24 text-sm font-medium text-slate-400">Sunday</span>
+            <input type="time" value="00:00" disabled class="border border-slate-200 rounded-lg px-2 py-1.5 text-sm bg-slate-50"/>
+            <span class="text-slate-300">to</span>
+            <input type="time" value="00:00" disabled class="border border-slate-200 rounded-lg px-2 py-1.5 text-sm bg-slate-50"/>
+            <input type="checkbox" class="rounded border-slate-300 text-brand-orange focus:ring-brand-orange"/>
+          </div>
+        </div>
+        <div class="flex justify-end mt-4"><button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-2 rounded-lg text-sm font-medium">Save Hours</button></div>
+      </div>
+
+      <!-- Response Time Goals -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-1 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">target</span> Response Time Goals</h3>
+        <p class="text-sm text-slate-500 mb-4">Set targets for lead response and follow-up timing</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">First Contact Target</label>
+            <div class="flex items-center gap-2">
+              <input type="number" value="4" class="w-20 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange"/>
+              <select class="border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange">
+                <option selected>hours</option>
+                <option>minutes</option>
+              </select>
+            </div>
+            <p class="text-xs text-slate-400 mt-1">Current avg: 2.4 hours</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Quote Delivery Target</label>
+            <div class="flex items-center gap-2">
+              <input type="number" value="5" class="w-20 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange"/>
+              <select class="border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange">
+                <option>hours</option>
+                <option selected>days</option>
+              </select>
+            </div>
+            <p class="text-xs text-slate-400 mt-1">Current avg: 5.2 days</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Follow-up After No Response</label>
+            <div class="flex items-center gap-2">
+              <input type="number" value="48" class="w-20 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange"/>
+              <select class="border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange">
+                <option selected>hours</option>
+                <option>days</option>
+              </select>
+            </div>
+            <p class="text-xs text-slate-400 mt-1">Alert triggered when exceeded</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Quote Expiration</label>
+            <div class="flex items-center gap-2">
+              <input type="number" value="30" class="w-20 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange"/>
+              <select class="border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange">
+                <option>hours</option>
+                <option selected>days</option>
+              </select>
+            </div>
+            <p class="text-xs text-slate-400 mt-1">Alert at 7 days before expiry</p>
+          </div>
+        </div>
+        <div class="flex justify-end mt-4"><button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-2 rounded-lg text-sm font-medium">Save Goals</button></div>
+      </div>
+    </div>
+
+    <!-- ETI Footer -->
+    <div class="text-center mt-8 mb-4"><div class="text-xs text-slate-400">Lead management system powered by <a href="https://etitechnology.com" class="text-brand-orange hover:underline">ETI Technology</a></div></div>
+  </main>
+</div>
+</body></html>

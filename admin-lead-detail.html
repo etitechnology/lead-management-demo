@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lead Detail &mdash; Robert Chen | Rivera Construction</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']},colors:{brand:{blue:'#1e3a5f',navy:'#0f2440',orange:'#e8722a','orange-dark':'#d4611f','orange-light':'#f5a623'}}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-brand-navy text-white shadow-lg fixed top-0 w-full z-50">
+  <div class="px-4 sm:px-6"><div class="flex justify-between items-center h-14">
+    <div class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-lg tracking-tight">Rivera Construction</span><span class="text-xs bg-brand-orange px-2 py-0.5 rounded-full ml-2 font-medium">ADMIN</span></div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Book Consultation</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Check Status</a>
+      <a href="portal-dashboard" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Client Portal</a>
+      <a href="admin-home" class="px-3 py-1.5 rounded-full text-sm font-medium bg-white/15">Admin Panel</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Sign In</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="relative p-2 text-slate-400 hover:text-white"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span></button>
+      <div class="flex items-center gap-2 ml-2 pl-3 border-l border-slate-600"><div class="w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div><span class="text-sm hidden sm:inline">Carlos Rivera</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="flex pt-14">
+  <!-- Sidebar -->
+  <aside class="w-56 bg-slate-800 text-slate-300 min-h-screen fixed left-0 top-14 overflow-y-auto pb-8">
+    <nav class="p-3 space-y-1 text-sm">
+      <a href="admin-home" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a>
+      <a href="admin-leads" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">view_kanban</span>Lead Board</a>
+      <a href="admin-lead-detail" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-slate-700 text-white font-medium"><span class="material-symbols-outlined text-lg">person</span>Lead Detail</a>
+      <a href="admin-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">analytics</span>Analytics</a>
+      <a href="admin-settings" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">settings</span>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-56 flex-1 p-6 min-h-screen">
+    <!-- Breadcrumb & Actions -->
+    <div class="flex justify-between items-center mb-6">
+      <div class="flex items-center gap-2 text-sm">
+        <a href="admin-leads" class="text-slate-500 hover:text-brand-orange">Lead Board</a>
+        <span class="material-symbols-outlined text-slate-400 text-base">chevron_right</span>
+        <span class="font-medium">Robert Chen</span>
+      </div>
+      <div class="flex gap-2">
+        <button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">request_quote</span> Quick Quote</button>
+        <button class="bg-white border border-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 flex items-center gap-1"><span class="material-symbols-outlined text-lg">event</span> Schedule Follow-up</button>
+        <button class="bg-white border border-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 flex items-center gap-1"><span class="material-symbols-outlined text-lg">more_vert</span></button>
+      </div>
+    </div>
+
+    <!-- Lead Header -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 mb-6">
+      <div class="flex items-start justify-between">
+        <div class="flex items-center gap-4">
+          <div class="w-16 h-16 bg-brand-blue rounded-2xl flex items-center justify-center text-white text-xl font-bold">RC</div>
+          <div>
+            <h1 class="text-2xl font-extrabold">Robert Chen</h1>
+            <div class="flex items-center gap-3 mt-1 text-sm text-slate-500">
+              <span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">mail</span> robert.chen@gmail.com</span>
+              <span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">phone</span> (714) 555-3847</span>
+              <span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">location_on</span> 2847 Maple Ave, Anaheim, CA 92801</span>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-lg text-sm font-medium">Contacted</span>
+          <span class="bg-red-100 text-red-700 px-3 py-1 rounded-lg text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High Priority</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Left Column -->
+      <div class="lg:col-span-2 space-y-6">
+        <!-- Service Details -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">home_repair_service</span> Service Requested</h3>
+          <div class="grid grid-cols-2 gap-4 text-sm">
+            <div><span class="text-slate-500 block mb-0.5">Service Type</span><span class="font-medium">Kitchen Remodeling</span></div>
+            <div><span class="text-slate-500 block mb-0.5">Budget Range</span><span class="font-medium">$50,000 &ndash; $100,000</span></div>
+            <div><span class="text-slate-500 block mb-0.5">Desired Timeline</span><span class="font-medium">Within 1 month</span></div>
+            <div><span class="text-slate-500 block mb-0.5">Lead Source</span><span class="font-medium">Google Search</span></div>
+            <div class="col-span-2"><span class="text-slate-500 block mb-0.5">Project Description</span><span class="text-slate-700">Complete kitchen remodel of our 1985 home. Want to remove the wall between kitchen and living room to create an open floor plan. Looking for quartz countertops, custom shaker cabinets in white, a large island with seating, new stainless appliances, and recessed lighting. Current kitchen is about 180 sq ft, will expand to ~250 sq ft with the wall removal. We've already had a structural engineer confirm the wall isn't load-bearing.</span></div>
+          </div>
+        </div>
+
+        <!-- Uploaded Photos -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">photo_library</span> Uploaded Photos</h3>
+          <div class="grid grid-cols-4 gap-3">
+            <div class="rounded-lg overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=200&h=150&fit=crop" alt="Current kitchen" class="w-full h-28 object-cover hover:scale-105 transition cursor-pointer"/>
+              <div class="text-xs text-slate-500 mt-1 px-0.5">Current kitchen overview</div>
+            </div>
+            <div class="rounded-lg overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=200&h=150&fit=crop" alt="Kitchen angle 2" class="w-full h-28 object-cover hover:scale-105 transition cursor-pointer"/>
+              <div class="text-xs text-slate-500 mt-1 px-0.5">Kitchen from dining side</div>
+            </div>
+            <div class="rounded-lg overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=200&h=150&fit=crop" alt="Inspiration" class="w-full h-28 object-cover hover:scale-105 transition cursor-pointer"/>
+              <div class="text-xs text-slate-500 mt-1 px-0.5">Inspiration photo</div>
+            </div>
+            <div class="rounded-lg overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=200&h=150&fit=crop" alt="Wall to remove" class="w-full h-28 object-cover hover:scale-105 transition cursor-pointer"/>
+              <div class="text-xs text-slate-500 mt-1 px-0.5">Wall to be removed</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Communication History -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+          <div class="p-6 border-b border-slate-200 flex justify-between items-center">
+            <h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">forum</span> Communication History</h3>
+            <span class="text-xs text-slate-400">5 messages</span>
+          </div>
+          <div class="divide-y divide-slate-100">
+            <!-- Message 1: Outbound call -->
+            <div class="p-5">
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold flex-shrink-0">MS</div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-2 mb-1">
+                    <span class="font-medium text-sm">Maria Santos</span>
+                    <span class="bg-blue-100 text-blue-700 px-1.5 py-0.5 rounded text-xs">Phone Call</span>
+                    <span class="text-xs text-slate-400">Mar 30, 2026 &bull; 2:15 PM</span>
+                  </div>
+                  <p class="text-sm text-slate-600">Called Robert to discuss his kitchen remodel inquiry. He's very interested and wants to move quickly. Confirmed the wall between kitchen and living room is not load-bearing (has engineer report). Wants to schedule in-home consultation this week. Prefers Thursday afternoon. Mentioned he got 2 other quotes but liked our reviews. Budget is firm at $75K.</p>
+                </div>
+              </div>
+            </div>
+            <!-- Message 2: Email from lead -->
+            <div class="p-5 bg-slate-50">
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold flex-shrink-0">RC</div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-2 mb-1">
+                    <span class="font-medium text-sm">Robert Chen</span>
+                    <span class="bg-green-100 text-green-700 px-1.5 py-0.5 rounded text-xs">Email</span>
+                    <span class="text-xs text-slate-400">Mar 29, 2026 &bull; 11:30 AM</span>
+                  </div>
+                  <p class="text-sm text-slate-600">Hi, thanks for the quick follow-up! I forgot to mention in my inquiry &mdash; we also want to upgrade the flooring in the kitchen to match the living room hardwood (it's currently vinyl). Can you include that in the estimate? Also, do you handle the permit process? Our home is in Anaheim. Thanks, Robert</p>
+                </div>
+              </div>
+            </div>
+            <!-- Message 3: Auto-response -->
+            <div class="p-5">
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold flex-shrink-0">MS</div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-2 mb-1">
+                    <span class="font-medium text-sm">Maria Santos</span>
+                    <span class="bg-green-100 text-green-700 px-1.5 py-0.5 rounded text-xs">Email</span>
+                    <span class="text-xs text-slate-400">Mar 28, 2026 &bull; 4:20 PM</span>
+                  </div>
+                  <p class="text-sm text-slate-600">Hi Robert, thanks for reaching out to Rivera Construction! I'm Maria, your dedicated point of contact. I'd love to learn more about your kitchen remodel project. Absolutely, we handle all permits for Anaheim and the surrounding cities. I'll give you a call tomorrow to discuss the details. In the meantime, feel free to share any inspiration photos you have in mind!</p>
+                </div>
+              </div>
+            </div>
+            <!-- Message 4: Inquiry submitted -->
+            <div class="p-5 bg-slate-50">
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold flex-shrink-0">RC</div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-2 mb-1">
+                    <span class="font-medium text-sm">Robert Chen</span>
+                    <span class="bg-purple-100 text-purple-700 px-1.5 py-0.5 rounded text-xs">Portal Message</span>
+                    <span class="text-xs text-slate-400">Mar 28, 2026 &bull; 10:45 AM</span>
+                  </div>
+                  <p class="text-sm text-slate-600">I also wanted to share these photos of what we're going for. We really love the modern white kitchen look with warm wood accents. The Pinterest board I shared has a lot of our inspiration.</p>
+                </div>
+              </div>
+            </div>
+            <!-- Message 5: System -->
+            <div class="p-5">
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-green-600 text-base">check_circle</span></div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-2 mb-1">
+                    <span class="font-medium text-sm text-slate-500">System</span>
+                    <span class="bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded text-xs">Auto-response</span>
+                    <span class="text-xs text-slate-400">Mar 27, 2026 &bull; 3:12 PM</span>
+                  </div>
+                  <p class="text-sm text-slate-500">Inquiry received &mdash; auto-confirmation email sent. Confirmation code: RC-2026-0831</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Reply Box -->
+          <div class="p-5 border-t border-slate-200 bg-slate-50">
+            <div class="flex gap-3">
+              <div class="w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold flex-shrink-0">CR</div>
+              <div class="flex-1">
+                <textarea rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange resize-none" placeholder="Send a message to Robert..."></textarea>
+                <div class="flex justify-between items-center mt-2">
+                  <div class="flex gap-2">
+                    <button class="text-sm text-slate-500 hover:text-brand-orange flex items-center gap-1"><span class="material-symbols-outlined text-base">attach_file</span> Attach</button>
+                    <button class="text-sm text-slate-500 hover:text-brand-orange flex items-center gap-1"><span class="material-symbols-outlined text-base">description</span> Template</button>
+                  </div>
+                  <div class="flex gap-2">
+                    <select class="border border-slate-300 rounded-lg px-2 py-1 text-xs">
+                      <option>Email</option>
+                      <option>SMS</option>
+                      <option>Portal Message</option>
+                    </select>
+                    <button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-1.5 rounded-lg text-sm font-medium flex items-center gap-1 transition"><span class="material-symbols-outlined text-base">send</span> Send</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="space-y-6">
+        <!-- Assignment & Status -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h3 class="font-bold mb-4">Assignment</h3>
+          <div class="space-y-3 text-sm">
+            <div>
+              <span class="text-slate-500 block mb-1">Assigned To</span>
+              <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MS</div>
+                <div><div class="font-medium">Maria Santos</div><div class="text-xs text-slate-400">Sales Manager</div></div>
+              </div>
+            </div>
+            <div>
+              <span class="text-slate-500 block mb-1">Status</span>
+              <select class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+                <option>New</option>
+                <option selected>Contacted</option>
+                <option>Quoted</option>
+                <option>Won</option>
+                <option>Lost</option>
+              </select>
+            </div>
+            <div>
+              <span class="text-slate-500 block mb-1">Priority</span>
+              <select class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+                <option selected>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Status History -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">history</span> Status History</h3>
+          <div class="space-y-4 relative">
+            <div class="absolute left-[7px] top-2 bottom-2 w-0.5 bg-slate-200"></div>
+            <div class="flex items-start gap-3 relative">
+              <div class="w-3.5 h-3.5 rounded-full bg-yellow-500 border-2 border-white z-10 mt-0.5"></div>
+              <div><div class="font-medium text-sm">Contacted</div><div class="text-xs text-slate-400">Mar 28, 2026 4:20 PM &bull; Maria Santos</div></div>
+            </div>
+            <div class="flex items-start gap-3 relative">
+              <div class="w-3.5 h-3.5 rounded-full bg-green-500 border-2 border-white z-10 mt-0.5"></div>
+              <div><div class="font-medium text-sm">Reviewed</div><div class="text-xs text-slate-400">Mar 28, 2026 10:15 AM &bull; Maria Santos</div></div>
+            </div>
+            <div class="flex items-start gap-3 relative">
+              <div class="w-3.5 h-3.5 rounded-full bg-blue-500 border-2 border-white z-10 mt-0.5"></div>
+              <div><div class="font-medium text-sm">New</div><div class="text-xs text-slate-400">Mar 27, 2026 3:12 PM &bull; Web Form</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Internal Notes -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">sticky_note_2</span> Internal Notes</h3>
+          <div class="space-y-3">
+            <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-3">
+              <div class="text-xs text-slate-400 mb-1">Maria Santos &bull; Mar 30</div>
+              <p class="text-sm text-slate-700">Robert has 2 competing quotes. He liked our reviews and was impressed by our permit handling. Budget is firm at $75K. Wants to start ASAP. Schedule Carlos for Thursday consultation.</p>
+            </div>
+            <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-3">
+              <div class="text-xs text-slate-400 mb-1">Maria Santos &bull; Mar 28</div>
+              <p class="text-sm text-slate-700">Strong lead. High budget, clear vision, ready to move. Structural engineer already confirmed wall removal is possible. Prioritize this one.</p>
+            </div>
+          </div>
+          <textarea rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm mt-3 focus:ring-2 focus:ring-brand-orange focus:border-brand-orange resize-none" placeholder="Add internal note..."></textarea>
+          <button class="text-sm text-brand-orange font-medium mt-1 hover:underline">Save Note</button>
+        </div>
+
+        <!-- Lead Score -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h3 class="font-bold mb-3">Lead Score</h3>
+          <div class="flex items-center gap-4 mb-3">
+            <div class="text-4xl font-extrabold text-green-600">92</div>
+            <div class="flex-1">
+              <div class="w-full bg-slate-200 rounded-full h-2.5">
+                <div class="bg-green-500 h-2.5 rounded-full" style="width:92%"></div>
+              </div>
+              <div class="text-xs text-slate-400 mt-1">High likelihood to convert</div>
+            </div>
+          </div>
+          <div class="space-y-1.5 text-xs text-slate-600">
+            <div class="flex justify-between"><span>Budget match</span><span class="font-medium text-green-600">+25</span></div>
+            <div class="flex justify-between"><span>Timeline urgency</span><span class="font-medium text-green-600">+20</span></div>
+            <div class="flex justify-between"><span>Engaged (photos uploaded)</span><span class="font-medium text-green-600">+15</span></div>
+            <div class="flex justify-between"><span>Responded to outreach</span><span class="font-medium text-green-600">+20</span></div>
+            <div class="flex justify-between"><span>Google lead source</span><span class="font-medium text-green-600">+12</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

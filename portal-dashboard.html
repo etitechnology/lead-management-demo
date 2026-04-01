@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Client Portal | Rivera Construction</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']},colors:{brand:{blue:'#1e3a5f',navy:'#0f2440',orange:'#e8722a','orange-dark':'#d4611f','orange-light':'#f5a623'}}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-brand-navy text-white shadow-lg fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <a href="./" class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-lg tracking-tight">Rivera Construction</span></a>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Book Consultation</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Check Status</a>
+      <a href="portal-dashboard" class="px-3 py-1.5 rounded-full text-sm font-medium bg-white/15">Client Portal</a>
+      <a href="admin-home" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Admin Panel</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Sign In</a>
+    </div>
+    <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden p-2"><span class="material-symbols-outlined">menu</span></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2">
+    <a href="./" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Book Consultation</a>
+    <a href="login" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Check Status</a>
+    <a href="portal-dashboard" class="block px-3 py-2 rounded-lg text-sm font-medium bg-white/15">Client Portal</a>
+    <a href="admin-home" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Admin Panel</a>
+    <a href="login" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Sign In</a>
+  </div>
+</nav>
+
+<div class="pt-16">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+    <!-- Welcome Header -->
+    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8">
+      <div>
+        <h1 class="text-2xl font-extrabold">Welcome, Jennifer</h1>
+        <p class="text-slate-500 text-sm">Your inquiry status and project updates</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="text-xs text-slate-400">Confirmation:</span>
+        <span class="bg-slate-200 text-slate-700 px-2.5 py-1 rounded text-xs font-mono font-medium">RC-2026-0847</span>
+        <a href="login" class="text-sm text-slate-500 hover:text-slate-700 ml-2"><span class="material-symbols-outlined text-base align-text-bottom">logout</span> Sign Out</a>
+      </div>
+    </div>
+
+    <!-- Status Timeline -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8 mb-6">
+      <h2 class="font-bold text-lg mb-6">Inquiry Status</h2>
+      <div class="flex items-center justify-between mb-8 relative">
+        <!-- Progress line -->
+        <div class="absolute top-4 left-0 right-0 h-0.5 bg-slate-200"></div>
+        <div class="absolute top-4 left-0 h-0.5 bg-green-500" style="width:37.5%"></div>
+        <!-- Steps -->
+        <div class="relative flex flex-col items-center z-10">
+          <div class="w-8 h-8 rounded-full bg-green-500 text-white flex items-center justify-center text-sm"><span class="material-symbols-outlined text-base">check</span></div>
+          <span class="text-xs font-medium mt-2 text-green-700">Submitted</span>
+          <span class="text-xs text-slate-400">Mar 28</span>
+        </div>
+        <div class="relative flex flex-col items-center z-10">
+          <div class="w-8 h-8 rounded-full bg-green-500 text-white flex items-center justify-center text-sm"><span class="material-symbols-outlined text-base">check</span></div>
+          <span class="text-xs font-medium mt-2 text-green-700">Reviewed</span>
+          <span class="text-xs text-slate-400">Mar 29</span>
+        </div>
+        <div class="relative flex flex-col items-center z-10">
+          <div class="w-8 h-8 rounded-full bg-brand-orange text-white flex items-center justify-center text-sm animate-pulse"><span class="material-symbols-outlined text-base">radio_button_checked</span></div>
+          <span class="text-xs font-semibold mt-2 text-brand-orange">Contacted</span>
+          <span class="text-xs text-slate-400">Mar 31</span>
+        </div>
+        <div class="relative flex flex-col items-center z-10">
+          <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-400 flex items-center justify-center text-sm font-bold">4</div>
+          <span class="text-xs font-medium mt-2 text-slate-400">Quoted</span>
+          <span class="text-xs text-slate-400">&mdash;</span>
+        </div>
+        <div class="relative flex flex-col items-center z-10">
+          <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-400 flex items-center justify-center text-sm font-bold">5</div>
+          <span class="text-xs font-medium mt-2 text-slate-400">Won</span>
+          <span class="text-xs text-slate-400">&mdash;</span>
+        </div>
+      </div>
+      <div class="bg-orange-50 border border-orange-200 rounded-lg p-4">
+        <div class="flex items-start gap-3">
+          <span class="material-symbols-outlined text-brand-orange mt-0.5">info</span>
+          <div>
+            <div class="font-semibold text-sm text-brand-orange">We've been in touch!</div>
+            <p class="text-sm text-slate-600 mt-1">Maria Santos from our team called you on March 31st. We're working on your personalized quote for the kitchen remodel. You should receive it within 2 business days.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Inquiry Details -->
+    <div class="grid md:grid-cols-2 gap-6 mb-6">
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">description</span> Inquiry Details</h3>
+        <div class="space-y-3 text-sm">
+          <div class="flex justify-between"><span class="text-slate-500">Service</span><span class="font-medium">Kitchen Remodeling</span></div>
+          <div class="flex justify-between"><span class="text-slate-500">Submitted</span><span class="font-medium">March 28, 2026</span></div>
+          <div class="flex justify-between"><span class="text-slate-500">Budget Range</span><span class="font-medium">$50,000 &ndash; $100,000</span></div>
+          <div class="flex justify-between"><span class="text-slate-500">Timeline</span><span class="font-medium">Within 1 month</span></div>
+          <div class="flex justify-between"><span class="text-slate-500">Assigned To</span><span class="font-medium">Maria Santos</span></div>
+          <hr class="border-slate-100"/>
+          <div><span class="text-slate-500 block mb-1">Project Description</span><span class="text-slate-700">Looking to do a complete kitchen remodel. Want to open up the wall between kitchen and dining room, add an island, new quartz countertops, custom cabinets, and update all appliances. Current kitchen is from the 1990s.</span></div>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">contact_phone</span> Your Information</h3>
+        <div class="space-y-3 text-sm">
+          <div class="flex justify-between"><span class="text-slate-500">Name</span><span class="font-medium">Jennifer Walsh</span></div>
+          <div class="flex justify-between"><span class="text-slate-500">Email</span><span class="font-medium">jennifer.walsh@email.com</span></div>
+          <div class="flex justify-between"><span class="text-slate-500">Phone</span><span class="font-medium">(714) 555-8923</span></div>
+          <div class="flex justify-between"><span class="text-slate-500">Address</span><span class="font-medium">4521 Coral Dr, Huntington Beach, CA 92648</span></div>
+          <div class="flex justify-between"><span class="text-slate-500">Source</span><span class="font-medium">Google Search</span></div>
+        </div>
+        <div class="mt-4 pt-4 border-t border-slate-100">
+          <p class="text-xs text-slate-400">Need to update your info? Reply to any of our emails or call (714) 555-1234.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 mb-6">
+      <div class="p-6 border-b border-slate-200">
+        <h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">chat</span> Messages</h3>
+      </div>
+      <div class="divide-y divide-slate-100">
+        <!-- Message from business -->
+        <div class="p-5">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold flex-shrink-0">MS</div>
+            <div class="flex-1">
+              <div class="flex items-center gap-2 mb-1"><span class="font-medium text-sm">Maria Santos</span><span class="text-xs text-slate-400">Mar 31, 2026 &bull; 10:15 AM</span></div>
+              <p class="text-sm text-slate-600">Hi Jennifer! Thank you for reaching out about your kitchen remodel. I tried calling you this morning but didn't catch you. I'd love to schedule a time for Carlos (our owner) to come out and take a look at the space. Would Thursday or Friday afternoon work for a free in-home consultation? We'll bring some material samples too!</p>
+            </div>
+          </div>
+        </div>
+        <!-- Auto notification -->
+        <div class="p-5 bg-slate-50">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-green-600 text-base">notifications</span></div>
+            <div class="flex-1">
+              <div class="flex items-center gap-2 mb-1"><span class="font-medium text-sm text-slate-500">System Notification</span><span class="text-xs text-slate-400">Mar 29, 2026 &bull; 9:00 AM</span></div>
+              <p class="text-sm text-slate-500">Your inquiry has been reviewed by our team and assigned to Maria Santos (Sales Manager). She will be reaching out to you shortly.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Confirmation -->
+        <div class="p-5 bg-slate-50">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-green-600 text-base">check_circle</span></div>
+            <div class="flex-1">
+              <div class="flex items-center gap-2 mb-1"><span class="font-medium text-sm text-slate-500">System Notification</span><span class="text-xs text-slate-400">Mar 28, 2026 &bull; 3:42 PM</span></div>
+              <p class="text-sm text-slate-500">Your inquiry for Kitchen Remodeling has been received. Confirmation code: RC-2026-0847. We typically respond within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Reply Box -->
+      <div class="p-5 border-t border-slate-200 bg-slate-50">
+        <div class="flex gap-3">
+          <div class="w-8 h-8 bg-brand-orange rounded-full flex items-center justify-center text-white text-xs font-bold flex-shrink-0">JW</div>
+          <div class="flex-1">
+            <textarea rows="2" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange resize-none" placeholder="Type a message to the Rivera Construction team..."></textarea>
+            <div class="flex justify-between items-center mt-2">
+              <button class="text-sm text-slate-500 hover:text-brand-orange flex items-center gap-1"><span class="material-symbols-outlined text-base">attach_file</span> Attach Photos</button>
+              <button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-1.5 rounded-lg text-sm font-medium flex items-center gap-1 transition"><span class="material-symbols-outlined text-base">send</span> Send</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add Info Section -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+      <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-brand-blue text-lg">add_photo_alternate</span> Upload Project Photos</h3>
+      <p class="text-sm text-slate-500 mb-4">Share photos of your current kitchen to help us prepare your consultation</p>
+      <div class="border-2 border-dashed border-slate-300 rounded-xl p-8 text-center hover:border-brand-orange transition cursor-pointer">
+        <span class="material-symbols-outlined text-slate-400 text-4xl mb-2">cloud_upload</span>
+        <p class="text-sm text-slate-500">Drag &amp; drop photos here or <span class="text-brand-orange font-medium">browse</span></p>
+        <p class="text-xs text-slate-400 mt-1">JPG, PNG up to 10MB each &bull; Max 10 files</p>
+      </div>
+      <div class="grid grid-cols-3 gap-3 mt-4">
+        <div class="relative rounded-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=200&h=150&fit=crop" alt="Current Kitchen 1" class="w-full h-24 object-cover"/>
+          <div class="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-xs py-1 px-2">kitchen-current.jpg</div>
+        </div>
+        <div class="relative rounded-lg overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=200&h=150&fit=crop" alt="Current Kitchen 2" class="w-full h-24 object-cover"/>
+          <div class="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-xs py-1 px-2">kitchen-angle2.jpg</div>
+        </div>
+        <div class="border-2 border-dashed border-slate-200 rounded-lg h-24 flex items-center justify-center text-slate-400 hover:border-brand-orange hover:text-brand-orange cursor-pointer transition">
+          <span class="material-symbols-outlined text-2xl">add</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-400 py-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-white">Rivera Construction</span></div>
+      <div class="text-sm">Serving Orange County, CA &bull; (714) 555-1234 &bull; info@riveraconstruction.com</div>
+      <div class="text-xs">&copy; 2026 Rivera Construction. All rights reserved.</div>
+    </div>
+    <div class="text-center mt-6 pt-4 border-t border-slate-800"><div class="text-xs text-slate-500">Lead management system powered by <a href="https://etitechnology.com" class="text-brand-orange hover:underline">ETI Technology</a></div></div>
+  </div>
+</footer>
+</body></html>

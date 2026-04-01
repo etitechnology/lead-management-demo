@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Free Consultation | Rivera Construction</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']},colors:{brand:{blue:'#1e3a5f',navy:'#0f2440',orange:'#e8722a','orange-dark':'#d4611f','orange-light':'#f5a623'}}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}.step-active{display:block}.step-hidden{display:none}</style>
+</head>
+<body class="bg-white text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-brand-navy text-white shadow-lg fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <a href="./" class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-lg tracking-tight">Rivera Construction</span></a>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-1.5 rounded-full text-sm font-medium bg-white/15">Book Consultation</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Check Status</a>
+      <a href="portal-dashboard" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Client Portal</a>
+      <a href="admin-home" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Admin Panel</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Sign In</a>
+    </div>
+    <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden p-2"><span class="material-symbols-outlined">menu</span></button>
+  </div></div>
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2">
+    <a href="./" class="block px-3 py-2 rounded-lg text-sm font-medium bg-white/15">Book Consultation</a>
+    <a href="login" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Check Status</a>
+    <a href="portal-dashboard" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Client Portal</a>
+    <a href="admin-home" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Admin Panel</a>
+    <a href="login" class="block px-3 py-2 rounded-lg text-sm text-slate-300 hover:bg-white/10">Sign In</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="pt-16 bg-gradient-to-br from-brand-navy via-brand-blue to-slate-700 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-20 lg:py-28">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-white/10 px-3 py-1 rounded-full text-sm mb-6"><span class="material-symbols-outlined text-brand-orange text-base">verified</span> Licensed &amp; Insured &bull; ROC #298451</div>
+        <h1 class="text-4xl lg:text-5xl font-extrabold leading-tight mb-4">Transform Your Home With Orange County's Trusted Contractor</h1>
+        <p class="text-lg text-slate-300 mb-8 max-w-xl">From kitchen remodels to room additions, Rivera Construction delivers quality craftsmanship with transparent pricing. Get your free consultation today.</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#inquiry-form" class="bg-brand-orange hover:bg-brand-orange-dark text-white px-6 py-3 rounded-lg font-semibold flex items-center gap-2 transition"><span class="material-symbols-outlined">calendar_month</span> Book Free Consultation</a>
+          <a href="tel:7145551234" class="border border-white/30 hover:bg-white/10 px-6 py-3 rounded-lg font-semibold flex items-center gap-2 transition"><span class="material-symbols-outlined">phone</span> (714) 555-1234</a>
+        </div>
+        <div class="flex items-center gap-6 mt-8 text-sm text-slate-300">
+          <div class="flex items-center gap-1"><span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span> <span class="ml-1 font-medium text-white">4.9</span> (127 reviews)</div>
+          <div>15+ years experience</div>
+        </div>
+      </div>
+      <div class="hidden lg:block">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop" alt="Kitchen Remodel" class="rounded-2xl shadow-2xl w-full object-cover h-80"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Overview -->
+<section class="py-16 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-extrabold mb-3">Our Services</h2>
+      <p class="text-slate-500 max-w-2xl mx-auto">Full-service general contracting for residential projects throughout Orange County</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="services-remodeling" class="group bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=220&fit=crop" alt="Kitchen Remodeling" class="w-full h-48 object-cover"/>
+        <div class="p-5">
+          <h3 class="font-bold text-lg mb-2 group-hover:text-brand-orange transition">Kitchen &amp; Bath Remodeling</h3>
+          <p class="text-sm text-slate-500 mb-3">Complete kitchen and bathroom transformations with custom cabinetry, countertops, and modern fixtures.</p>
+          <span class="text-brand-orange text-sm font-semibold flex items-center gap-1">Learn More <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+        </div>
+      </a>
+      <a href="services-additions" class="group bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=400&h=220&fit=crop" alt="Room Additions" class="w-full h-48 object-cover"/>
+        <div class="p-5">
+          <h3 class="font-bold text-lg mb-2 group-hover:text-brand-orange transition">Room Additions &amp; Renovations</h3>
+          <p class="text-sm text-slate-500 mb-3">Expand your living space with seamless room additions, ADUs, and whole-home renovations.</p>
+          <span class="text-brand-orange text-sm font-semibold flex items-center gap-1">Learn More <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+        </div>
+      </a>
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=220&fit=crop" alt="Outdoor Living" class="w-full h-48 object-cover"/>
+        <div class="p-5">
+          <h3 class="font-bold text-lg mb-2">Outdoor Living</h3>
+          <p class="text-sm text-slate-500 mb-3">Patios, outdoor kitchens, pergolas, and landscaping to extend your living space outside.</p>
+          <span class="text-brand-orange text-sm font-semibold flex items-center gap-1">Get Started <span class="material-symbols-outlined text-base">arrow_forward</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Social Proof -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid md:grid-cols-4 gap-8 text-center">
+      <div><div class="text-4xl font-extrabold text-brand-blue">500+</div><div class="text-sm text-slate-500 mt-1">Projects Completed</div></div>
+      <div><div class="text-4xl font-extrabold text-brand-blue">15+</div><div class="text-sm text-slate-500 mt-1">Years in Business</div></div>
+      <div><div class="text-4xl font-extrabold text-brand-blue">4.9</div><div class="text-sm text-slate-500 mt-1">Average Rating</div></div>
+      <div><div class="text-4xl font-extrabold text-brand-blue">100%</div><div class="text-sm text-slate-500 mt-1">Licensed &amp; Insured</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Multi-Step Inquiry Form -->
+<section id="inquiry-form" class="py-16 bg-slate-50">
+  <div class="max-w-2xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-8">
+      <h2 class="text-3xl font-extrabold mb-3">Get Your Free Consultation</h2>
+      <p class="text-slate-500">Tell us about your project and we'll get back to you within 24 hours</p>
+    </div>
+
+    <!-- Progress Steps -->
+    <div class="flex items-center justify-center mb-8">
+      <div class="flex items-center gap-0">
+        <div id="prog-1" class="flex items-center gap-2"><div class="w-8 h-8 rounded-full bg-brand-orange text-white flex items-center justify-center text-sm font-bold">1</div><span class="text-sm font-medium text-brand-orange hidden sm:inline">Service</span></div>
+        <div class="w-8 sm:w-16 h-0.5 bg-slate-300 mx-2" id="line-1"></div>
+        <div id="prog-2" class="flex items-center gap-2"><div class="w-8 h-8 rounded-full bg-slate-300 text-white flex items-center justify-center text-sm font-bold">2</div><span class="text-sm font-medium text-slate-400 hidden sm:inline">Contact</span></div>
+        <div class="w-8 sm:w-16 h-0.5 bg-slate-300 mx-2" id="line-2"></div>
+        <div id="prog-3" class="flex items-center gap-2"><div class="w-8 h-8 rounded-full bg-slate-300 text-white flex items-center justify-center text-sm font-bold">3</div><span class="text-sm font-medium text-slate-400 hidden sm:inline">Details</span></div>
+        <div class="w-8 sm:w-16 h-0.5 bg-slate-300 mx-2" id="line-3"></div>
+        <div id="prog-4" class="flex items-center gap-2"><div class="w-8 h-8 rounded-full bg-slate-300 text-white flex items-center justify-center text-sm font-bold">4</div><span class="text-sm font-medium text-slate-400 hidden sm:inline">Done</span></div>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
+      <!-- Step 1: Service Type -->
+      <div id="step-1" class="step-active">
+        <h3 class="font-bold text-lg mb-4">What service are you interested in?</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="service-options">
+          <label class="service-option border-2 border-slate-200 rounded-xl p-4 cursor-pointer hover:border-brand-orange transition flex items-center gap-3">
+            <input type="radio" name="service" value="kitchen" class="hidden"/>
+            <span class="material-symbols-outlined text-brand-blue text-2xl">countertops</span>
+            <div><div class="font-semibold text-sm">Kitchen Remodeling</div><div class="text-xs text-slate-500">Full renovation or refresh</div></div>
+          </label>
+          <label class="service-option border-2 border-slate-200 rounded-xl p-4 cursor-pointer hover:border-brand-orange transition flex items-center gap-3">
+            <input type="radio" name="service" value="bathroom" class="hidden"/>
+            <span class="material-symbols-outlined text-brand-blue text-2xl">bathroom</span>
+            <div><div class="font-semibold text-sm">Bathroom Remodeling</div><div class="text-xs text-slate-500">Master bath or guest bath</div></div>
+          </label>
+          <label class="service-option border-2 border-slate-200 rounded-xl p-4 cursor-pointer hover:border-brand-orange transition flex items-center gap-3">
+            <input type="radio" name="service" value="addition" class="hidden"/>
+            <span class="material-symbols-outlined text-brand-blue text-2xl">add_home</span>
+            <div><div class="font-semibold text-sm">Room Addition</div><div class="text-xs text-slate-500">Expand your living space</div></div>
+          </label>
+          <label class="service-option border-2 border-slate-200 rounded-xl p-4 cursor-pointer hover:border-brand-orange transition flex items-center gap-3">
+            <input type="radio" name="service" value="renovation" class="hidden"/>
+            <span class="material-symbols-outlined text-brand-blue text-2xl">home_repair_service</span>
+            <div><div class="font-semibold text-sm">Home Renovation</div><div class="text-xs text-slate-500">Whole-home or partial</div></div>
+          </label>
+          <label class="service-option border-2 border-slate-200 rounded-xl p-4 cursor-pointer hover:border-brand-orange transition flex items-center gap-3">
+            <input type="radio" name="service" value="adu" class="hidden"/>
+            <span class="material-symbols-outlined text-brand-blue text-2xl">cottage</span>
+            <div><div class="font-semibold text-sm">ADU Construction</div><div class="text-xs text-slate-500">Accessory dwelling unit</div></div>
+          </label>
+          <label class="service-option border-2 border-slate-200 rounded-xl p-4 cursor-pointer hover:border-brand-orange transition flex items-center gap-3">
+            <input type="radio" name="service" value="outdoor" class="hidden"/>
+            <span class="material-symbols-outlined text-brand-blue text-2xl">deck</span>
+            <div><div class="font-semibold text-sm">Outdoor Living</div><div class="text-xs text-slate-500">Patio, kitchen, pergola</div></div>
+          </label>
+        </div>
+        <div class="mt-6 flex justify-end">
+          <button onclick="goToStep(2)" class="bg-brand-orange hover:bg-brand-orange-dark text-white px-6 py-2.5 rounded-lg font-semibold text-sm flex items-center gap-1 transition">Next <span class="material-symbols-outlined text-base">arrow_forward</span></button>
+        </div>
+      </div>
+
+      <!-- Step 2: Contact Info -->
+      <div id="step-2" class="step-hidden">
+        <h3 class="font-bold text-lg mb-4">Your Contact Information</h3>
+        <div class="space-y-4">
+          <div class="grid grid-cols-2 gap-4">
+            <div><label class="block text-sm font-medium text-slate-700 mb-1">First Name</label><input type="text" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="John"/></div>
+            <div><label class="block text-sm font-medium text-slate-700 mb-1">Last Name</label><input type="text" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="Smith"/></div>
+          </div>
+          <div><label class="block text-sm font-medium text-slate-700 mb-1">Email Address</label><input type="email" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="john@example.com"/></div>
+          <div><label class="block text-sm font-medium text-slate-700 mb-1">Phone Number</label><input type="tel" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="(714) 555-0000"/></div>
+          <div><label class="block text-sm font-medium text-slate-700 mb-1">Property Address</label><input type="text" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="123 Main St, Anaheim, CA 92801"/></div>
+        </div>
+        <div class="mt-6 flex justify-between">
+          <button onclick="goToStep(1)" class="text-slate-500 hover:text-slate-700 px-4 py-2.5 rounded-lg font-medium text-sm flex items-center gap-1"><span class="material-symbols-outlined text-base">arrow_back</span> Back</button>
+          <button onclick="goToStep(3)" class="bg-brand-orange hover:bg-brand-orange-dark text-white px-6 py-2.5 rounded-lg font-semibold text-sm flex items-center gap-1 transition">Next <span class="material-symbols-outlined text-base">arrow_forward</span></button>
+        </div>
+      </div>
+
+      <!-- Step 3: Project Details -->
+      <div id="step-3" class="step-hidden">
+        <h3 class="font-bold text-lg mb-4">Tell Us About Your Project</h3>
+        <div class="space-y-4">
+          <div><label class="block text-sm font-medium text-slate-700 mb-1">Estimated Budget</label>
+            <select class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+              <option value="">Select a range...</option>
+              <option>Under $25,000</option>
+              <option>$25,000 - $50,000</option>
+              <option>$50,000 - $100,000</option>
+              <option>$100,000 - $200,000</option>
+              <option>$200,000+</option>
+            </select>
+          </div>
+          <div><label class="block text-sm font-medium text-slate-700 mb-1">Desired Timeline</label>
+            <select class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+              <option value="">When would you like to start?</option>
+              <option>ASAP</option>
+              <option>Within 1 month</option>
+              <option>1-3 months</option>
+              <option>3-6 months</option>
+              <option>Just exploring options</option>
+            </select>
+          </div>
+          <div><label class="block text-sm font-medium text-slate-700 mb-1">Project Description</label>
+            <textarea rows="4" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange" placeholder="Tell us what you have in mind..."></textarea>
+          </div>
+          <div><label class="block text-sm font-medium text-slate-700 mb-1">How did you hear about us?</label>
+            <select class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+              <option value="">Select...</option>
+              <option>Google Search</option>
+              <option>Yelp</option>
+              <option>Facebook</option>
+              <option>Referral / Word of Mouth</option>
+              <option>Nextdoor</option>
+              <option>Drove by a project</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="mt-6 flex justify-between">
+          <button onclick="goToStep(2)" class="text-slate-500 hover:text-slate-700 px-4 py-2.5 rounded-lg font-medium text-sm flex items-center gap-1"><span class="material-symbols-outlined text-base">arrow_back</span> Back</button>
+          <button onclick="goToStep(4)" class="bg-brand-orange hover:bg-brand-orange-dark text-white px-6 py-2.5 rounded-lg font-semibold text-sm flex items-center gap-1 transition">Submit Request <span class="material-symbols-outlined text-base">send</span></button>
+        </div>
+      </div>
+
+      <!-- Step 4: Confirmation -->
+      <div id="step-4" class="step-hidden text-center py-8">
+        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4"><span class="material-symbols-outlined text-green-600 text-3xl" style="font-variation-settings:'FILL' 1;">check_circle</span></div>
+        <h3 class="font-bold text-xl mb-2">Thank You!</h3>
+        <p class="text-slate-500 mb-4 max-w-md mx-auto">Your consultation request has been submitted. Our team will reach out within 24 hours to discuss your project.</p>
+        <div class="bg-slate-50 rounded-lg p-4 max-w-sm mx-auto mb-6">
+          <div class="text-sm text-slate-600"><span class="font-medium">Confirmation Code:</span> RC-2026-0847</div>
+          <div class="text-xs text-slate-400 mt-1">Save this code to check your inquiry status anytime</div>
+        </div>
+        <a href="login" class="text-brand-orange font-semibold text-sm hover:underline flex items-center justify-center gap-1"><span class="material-symbols-outlined text-base">visibility</span> Check Inquiry Status</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <h2 class="text-3xl font-extrabold text-center mb-10">What Our Clients Say</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-slate-50 rounded-xl p-6 border border-slate-200">
+        <div class="flex items-center gap-1 mb-3">
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="text-sm text-slate-600 mb-4">"Rivera Construction transformed our outdated kitchen into a modern dream. Carlos and his team were professional, on-time, and the quality of work was outstanding. Highly recommend!"</p>
+        <div class="flex items-center gap-3"><div class="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center text-white text-sm font-bold">LT</div><div><div class="font-medium text-sm">Lisa Thompson</div><div class="text-xs text-slate-500">Irvine, CA &bull; Kitchen Remodel</div></div></div>
+      </div>
+      <div class="bg-slate-50 rounded-xl p-6 border border-slate-200">
+        <div class="flex items-center gap-1 mb-3">
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="text-sm text-slate-600 mb-4">"We added a 400 sq ft family room and the whole process was seamless. From permits to final inspection, Rivera handled everything. The addition looks like it was always part of the house."</p>
+        <div class="flex items-center gap-3"><div class="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center text-white text-sm font-bold">RM</div><div><div class="font-medium text-sm">Robert Martinez</div><div class="text-xs text-slate-500">Anaheim, CA &bull; Room Addition</div></div></div>
+      </div>
+      <div class="bg-slate-50 rounded-xl p-6 border border-slate-200">
+        <div class="flex items-center gap-1 mb-3">
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-yellow-400 text-base" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="text-sm text-slate-600 mb-4">"Best contractor experience we've ever had. They built our ADU in under 4 months and stayed within budget. Maria kept us updated every step of the way. True professionals."</p>
+        <div class="flex items-center gap-3"><div class="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center text-white text-sm font-bold">KN</div><div><div class="font-medium text-sm">Karen Nguyen</div><div class="text-xs text-slate-500">Costa Mesa, CA &bull; ADU Construction</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Footer -->
+<section class="bg-brand-navy text-white py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+    <h2 class="text-2xl font-bold mb-2">Ready to Start Your Project?</h2>
+    <p class="text-slate-400 mb-6">Free consultations &bull; Transparent pricing &bull; No obligation</p>
+    <a href="#inquiry-form" class="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orange-dark text-white px-8 py-3 rounded-lg font-semibold transition"><span class="material-symbols-outlined">calendar_month</span> Book Your Consultation</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-400 py-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-white">Rivera Construction</span></div>
+      <div class="text-sm">Serving Orange County, CA &bull; (714) 555-1234 &bull; info@riveraconstruction.com</div>
+      <div class="text-xs">&copy; 2026 Rivera Construction. All rights reserved.</div>
+    </div>
+    <div class="text-center mt-6 pt-4 border-t border-slate-800"><div class="text-xs text-slate-500">Lead management system powered by <a href="https://etitechnology.com" class="text-brand-orange hover:underline">ETI Technology</a></div></div>
+  </div>
+</footer>
+
+<script>
+function goToStep(n) {
+  for (var i = 1; i <= 4; i++) {
+    document.getElementById('step-' + i).className = (i === n) ? 'step-active' : 'step-hidden';
+    var prog = document.getElementById('prog-' + i);
+    var circle = prog.querySelector('div');
+    var label = prog.querySelectorAll('span');
+    var lastLabel = label[label.length - 1];
+    if (i < n) {
+      circle.className = 'w-8 h-8 rounded-full bg-green-500 text-white flex items-center justify-center text-sm font-bold';
+      circle.textContent = '';
+      var checkIcon = document.createElement('span');
+      checkIcon.className = 'material-symbols-outlined text-base';
+      checkIcon.textContent = 'check';
+      circle.appendChild(checkIcon);
+      if (lastLabel && lastLabel.tagName === 'SPAN') lastLabel.className = 'text-sm font-medium text-green-600 hidden sm:inline';
+    } else if (i === n) {
+      circle.className = 'w-8 h-8 rounded-full bg-brand-orange text-white flex items-center justify-center text-sm font-bold';
+      circle.textContent = i;
+      if (lastLabel && lastLabel.tagName === 'SPAN') lastLabel.className = 'text-sm font-medium text-brand-orange hidden sm:inline';
+    } else {
+      circle.className = 'w-8 h-8 rounded-full bg-slate-300 text-white flex items-center justify-center text-sm font-bold';
+      circle.textContent = i;
+      if (lastLabel && lastLabel.tagName === 'SPAN') lastLabel.className = 'text-sm font-medium text-slate-400 hidden sm:inline';
+    }
+    if (i < 4) {
+      var line = document.getElementById('line-' + i);
+      line.className = (i < n) ? 'w-8 sm:w-16 h-0.5 bg-green-500 mx-2' : 'w-8 sm:w-16 h-0.5 bg-slate-300 mx-2';
+    }
+  }
+  window.scrollTo({ top: document.getElementById('inquiry-form').offsetTop - 80, behavior: 'smooth' });
+}
+document.querySelectorAll('.service-option').forEach(function(opt) {
+  opt.addEventListener('click', function() {
+    document.querySelectorAll('.service-option').forEach(function(o) { o.classList.remove('border-brand-orange', 'bg-orange-50'); });
+    this.classList.add('border-brand-orange', 'bg-orange-50');
+  });
+});
+</script>
+</body></html>

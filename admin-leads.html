@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lead Board | Rivera Construction</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']},colors:{brand:{blue:'#1e3a5f',navy:'#0f2440',orange:'#e8722a','orange-dark':'#d4611f','orange-light':'#f5a623'}}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-brand-navy text-white shadow-lg fixed top-0 w-full z-50">
+  <div class="px-4 sm:px-6"><div class="flex justify-between items-center h-14">
+    <div class="flex items-center gap-2"><span class="material-symbols-outlined text-brand-orange" style="font-variation-settings:'FILL' 1;">construction</span><span class="font-bold text-lg tracking-tight">Rivera Construction</span><span class="text-xs bg-brand-orange px-2 py-0.5 rounded-full ml-2 font-medium">ADMIN</span></div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Book Consultation</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Check Status</a>
+      <a href="portal-dashboard" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Client Portal</a>
+      <a href="admin-home" class="px-3 py-1.5 rounded-full text-sm font-medium bg-white/15">Admin Panel</a>
+      <a href="login" class="px-3 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10">Sign In</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="relative p-2 text-slate-400 hover:text-white"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span></button>
+      <div class="flex items-center gap-2 ml-2 pl-3 border-l border-slate-600"><div class="w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div><span class="text-sm hidden sm:inline">Carlos Rivera</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="flex pt-14">
+  <!-- Sidebar -->
+  <aside class="w-56 bg-slate-800 text-slate-300 min-h-screen fixed left-0 top-14 overflow-y-auto pb-8">
+    <nav class="p-3 space-y-1 text-sm">
+      <a href="admin-home" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a>
+      <a href="admin-leads" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-slate-700 text-white font-medium"><span class="material-symbols-outlined text-lg">view_kanban</span>Lead Board</a>
+      <a href="admin-lead-detail" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">person</span>Lead Detail</a>
+      <a href="admin-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">analytics</span>Analytics</a>
+      <a href="admin-settings" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">settings</span>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-56 flex-1 p-6 min-h-screen">
+    <div class="flex justify-between items-center mb-6">
+      <div><h1 class="text-2xl font-extrabold">Lead Board</h1><p class="text-slate-500 text-sm">127 total leads this month</p></div>
+      <div class="flex gap-2">
+        <button class="bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">add</span> New Lead</button>
+        <button class="bg-white border border-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 flex items-center gap-1"><span class="material-symbols-outlined text-lg">download</span> Export CSV</button>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 mb-6">
+      <div class="flex flex-wrap gap-3 items-center">
+        <div class="flex items-center gap-2">
+          <span class="text-sm font-medium text-slate-600">Status:</span>
+          <select class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+            <option>All Statuses</option>
+            <option>New</option>
+            <option>Contacted</option>
+            <option>Quoted</option>
+            <option>Won</option>
+            <option>Lost</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-sm font-medium text-slate-600">Service:</span>
+          <select class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+            <option>All Services</option>
+            <option>Kitchen Remodel</option>
+            <option>Bathroom Remodel</option>
+            <option>Room Addition</option>
+            <option>ADU Construction</option>
+            <option>Home Renovation</option>
+            <option>Outdoor Living</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-sm font-medium text-slate-600">Assigned:</span>
+          <select class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+            <option>All Staff</option>
+            <option>Carlos Rivera</option>
+            <option>Maria Santos</option>
+            <option>David Kim</option>
+            <option>Jennifer Ortiz</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-sm font-medium text-slate-600">Date:</span>
+          <select class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange">
+            <option>This Month</option>
+            <option>Last 7 Days</option>
+            <option>Last 30 Days</option>
+            <option>Last 90 Days</option>
+            <option>All Time</option>
+          </select>
+        </div>
+        <div class="flex-1"></div>
+        <div class="relative">
+          <span class="material-symbols-outlined text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 text-lg">search</span>
+          <input type="text" class="border border-slate-300 rounded-lg pl-9 pr-3 py-1.5 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange w-48" placeholder="Search leads..."/>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lead Table -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead class="bg-slate-50 border-b border-slate-200">
+            <tr>
+              <th class="text-left px-4 py-3 font-semibold text-slate-600 cursor-pointer hover:text-brand-orange">Name <span class="material-symbols-outlined text-xs align-middle">unfold_more</span></th>
+              <th class="text-left px-4 py-3 font-semibold text-slate-600 cursor-pointer hover:text-brand-orange">Service <span class="material-symbols-outlined text-xs align-middle">unfold_more</span></th>
+              <th class="text-left px-4 py-3 font-semibold text-slate-600 cursor-pointer hover:text-brand-orange">Submitted <span class="material-symbols-outlined text-xs align-middle">unfold_more</span></th>
+              <th class="text-left px-4 py-3 font-semibold text-slate-600">Status</th>
+              <th class="text-left px-4 py-3 font-semibold text-slate-600">Assigned To</th>
+              <th class="text-left px-4 py-3 font-semibold text-slate-600">Priority</th>
+              <th class="text-left px-4 py-3 font-semibold text-slate-600 cursor-pointer hover:text-brand-orange">Last Contact <span class="material-symbols-outlined text-xs align-middle">unfold_more</span></th>
+              <th class="text-left px-4 py-3 font-semibold text-slate-600"></th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><a href="admin-lead-detail" class="font-medium text-brand-blue hover:underline">Robert Chen</a><div class="text-xs text-slate-400">robert.chen@gmail.com</div></td>
+              <td class="px-4 py-3">Kitchen Remodel</td>
+              <td class="px-4 py-3">Mar 27, 2026</td>
+              <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-0.5 rounded text-xs font-medium">Contacted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MS</div>Maria Santos</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">Mar 30</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Jennifer Walsh</span><div class="text-xs text-slate-400">jennifer.walsh@email.com</div></td>
+              <td class="px-4 py-3">Kitchen Remodel</td>
+              <td class="px-4 py-3">Mar 28, 2026</td>
+              <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-0.5 rounded text-xs font-medium">Contacted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MS</div>Maria Santos</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">Mar 31</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Sarah Kim</span><div class="text-xs text-slate-400">sarah.kim@outlook.com</div></td>
+              <td class="px-4 py-3">Bathroom Remodel</td>
+              <td class="px-4 py-3">Apr 1, 2026</td>
+              <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded text-xs font-medium">New</span></td>
+              <td class="px-4 py-3"><span class="text-slate-400">Unassigned</span></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">&mdash;</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Tom Bradley</span><div class="text-xs text-slate-400">tombradley@yahoo.com</div></td>
+              <td class="px-4 py-3">ADU Construction</td>
+              <td class="px-4 py-3">Apr 1, 2026</td>
+              <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded text-xs font-medium">New</span></td>
+              <td class="px-4 py-3"><span class="text-slate-400">Unassigned</span></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">&mdash;</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Mike Tran</span><div class="text-xs text-slate-400">miketran92@gmail.com</div></td>
+              <td class="px-4 py-3">Kitchen Remodel</td>
+              <td class="px-4 py-3">Mar 30, 2026</td>
+              <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded text-xs font-medium">New</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center text-white text-xs font-bold">DK</div>David Kim</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">&mdash;</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Amy Nguyen</span><div class="text-xs text-slate-400">amy.nguyen@icloud.com</div></td>
+              <td class="px-4 py-3">Room Addition</td>
+              <td class="px-4 py-3">Mar 29, 2026</td>
+              <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-0.5 rounded text-xs font-medium">Contacted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MS</div>Maria Santos</div></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">Mar 31</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">David Park</span><div class="text-xs text-slate-400">dpark@gmail.com</div></td>
+              <td class="px-4 py-3">Outdoor Living</td>
+              <td class="px-4 py-3">Mar 25, 2026</td>
+              <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded text-xs font-medium">Quoted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center text-white text-xs font-bold">DK</div>David Kim</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">Mar 28</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Lisa Hernandez</span><div class="text-xs text-slate-400">lisah@protonmail.com</div></td>
+              <td class="px-4 py-3">Home Renovation</td>
+              <td class="px-4 py-3">Mar 22, 2026</td>
+              <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded text-xs font-medium">Quoted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div>Carlos Rivera</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">Mar 26</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Chris Martinez</span><div class="text-xs text-slate-400">chrism@hotmail.com</div></td>
+              <td class="px-4 py-3">Kitchen Remodel</td>
+              <td class="px-4 py-3">Mar 20, 2026</td>
+              <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded text-xs font-medium">Quoted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center text-white text-xs font-bold">DK</div>David Kim</div></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">Mar 25</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Karen Lee</span><div class="text-xs text-slate-400">karenlee88@gmail.com</div></td>
+              <td class="px-4 py-3">ADU Construction</td>
+              <td class="px-4 py-3">Mar 15, 2026</td>
+              <td class="px-4 py-3"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Won</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div>Carlos Rivera</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">Mar 30</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">James Wilson</span><div class="text-xs text-slate-400">jwilson@gmail.com</div></td>
+              <td class="px-4 py-3">Bathroom Remodel</td>
+              <td class="px-4 py-3">Mar 12, 2026</td>
+              <td class="px-4 py-3"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Won</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MS</div>Maria Santos</div></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">Mar 29</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Patricia Gomez</span><div class="text-xs text-slate-400">pgomez@yahoo.com</div></td>
+              <td class="px-4 py-3">Kitchen Remodel</td>
+              <td class="px-4 py-3">Mar 10, 2026</td>
+              <td class="px-4 py-3"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Won</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center text-white text-xs font-bold">DK</div>David Kim</div></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">Mar 27</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Sandra Vega</span><div class="text-xs text-slate-400">svega22@gmail.com</div></td>
+              <td class="px-4 py-3">Bathroom Remodel</td>
+              <td class="px-4 py-3">Mar 29, 2026</td>
+              <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 px-2 py-0.5 rounded text-xs font-medium">New</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">JO</div>Jennifer Ortiz</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">&mdash;</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Tony Reyes</span><div class="text-xs text-slate-400">tony.reyes@outlook.com</div></td>
+              <td class="px-4 py-3">Room Addition</td>
+              <td class="px-4 py-3">Mar 18, 2026</td>
+              <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded text-xs font-medium">Quoted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div>Carlos Rivera</div></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">Mar 24</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Ann Park</span><div class="text-xs text-slate-400">annpark@gmail.com</div></td>
+              <td class="px-4 py-3">ADU Construction</td>
+              <td class="px-4 py-3">Mar 16, 2026</td>
+              <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded text-xs font-medium">Quoted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center text-white text-xs font-bold">DK</div>David Kim</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">Mar 22</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Ryan Taylor</span><div class="text-xs text-slate-400">rtaylor@gmail.com</div></td>
+              <td class="px-4 py-3">Kitchen Remodel</td>
+              <td class="px-4 py-3">Mar 14, 2026</td>
+              <td class="px-4 py-3"><span class="bg-red-100 text-red-700 px-2 py-0.5 rounded text-xs font-medium">Lost</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MS</div>Maria Santos</div></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">Mar 28</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Nancy Chang</span><div class="text-xs text-slate-400">nchang@icloud.com</div></td>
+              <td class="px-4 py-3">Outdoor Living</td>
+              <td class="px-4 py-3">Mar 26, 2026</td>
+              <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-0.5 rounded text-xs font-medium">Contacted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">JO</div>Jennifer Ortiz</div></td>
+              <td class="px-4 py-3"><span class="text-slate-500 font-medium">Low</span></td>
+              <td class="px-4 py-3">Mar 28</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Derek Johnson</span><div class="text-xs text-slate-400">derekj@gmail.com</div></td>
+              <td class="px-4 py-3">Home Renovation</td>
+              <td class="px-4 py-3">Mar 24, 2026</td>
+              <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-0.5 rounded text-xs font-medium">Contacted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div>Carlos Rivera</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">Mar 27</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Linda Pham</span><div class="text-xs text-slate-400">lpham@gmail.com</div></td>
+              <td class="px-4 py-3">Bathroom Remodel</td>
+              <td class="px-4 py-3">Mar 23, 2026</td>
+              <td class="px-4 py-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-0.5 rounded text-xs font-medium">Contacted</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-pink-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MS</div>Maria Santos</div></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">Mar 26</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Marcus Brown</span><div class="text-xs text-slate-400">mbrown44@yahoo.com</div></td>
+              <td class="px-4 py-3">ADU Construction</td>
+              <td class="px-4 py-3">Mar 8, 2026</td>
+              <td class="px-4 py-3"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Won</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-brand-blue rounded-full flex items-center justify-center text-white text-xs font-bold">CR</div>Carlos Rivera</div></td>
+              <td class="px-4 py-3"><span class="text-red-600 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">local_fire_department</span>High</span></td>
+              <td class="px-4 py-3">Mar 20</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Elena Ruiz</span><div class="text-xs text-slate-400">eruiz@gmail.com</div></td>
+              <td class="px-4 py-3">Home Renovation</td>
+              <td class="px-4 py-3">Mar 5, 2026</td>
+              <td class="px-4 py-3"><span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Won</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center text-white text-xs font-bold">DK</div>David Kim</div></td>
+              <td class="px-4 py-3"><span class="text-orange-500 font-medium">Medium</span></td>
+              <td class="px-4 py-3">Mar 18</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3"><span class="font-medium">Steve Nakamura</span><div class="text-xs text-slate-400">snakamura@gmail.com</div></td>
+              <td class="px-4 py-3">Room Addition</td>
+              <td class="px-4 py-3">Mar 3, 2026</td>
+              <td class="px-4 py-3"><span class="bg-red-100 text-red-700 px-2 py-0.5 rounded text-xs font-medium">Lost</span></td>
+              <td class="px-4 py-3"><div class="flex items-center gap-2"><div class="w-6 h-6 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">JO</div>Jennifer Ortiz</div></td>
+              <td class="px-4 py-3"><span class="text-slate-500 font-medium">Low</span></td>
+              <td class="px-4 py-3">Mar 15</td>
+              <td class="px-4 py-3"><button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">more_vert</span></button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- Pagination -->
+      <div class="px-4 py-3 border-t border-slate-200 flex items-center justify-between">
+        <div class="text-sm text-slate-500">Showing 1&ndash;22 of 127 leads</div>
+        <div class="flex gap-1">
+          <button class="px-3 py-1 rounded text-sm bg-brand-orange text-white font-medium">1</button>
+          <button class="px-3 py-1 rounded text-sm text-slate-600 hover:bg-slate-100">2</button>
+          <button class="px-3 py-1 rounded text-sm text-slate-600 hover:bg-slate-100">3</button>
+          <button class="px-3 py-1 rounded text-sm text-slate-600 hover:bg-slate-100">4</button>
+          <button class="px-3 py-1 rounded text-sm text-slate-600 hover:bg-slate-100">5</button>
+          <button class="px-3 py-1 rounded text-sm text-slate-600 hover:bg-slate-100">6</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>
